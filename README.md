@@ -5,6 +5,8 @@ Aplicativo mobile que ajuda pessoas idosas a lembrar os horários de remédios, 
 Projeto de Extensão **App Developer** do curso de Análise e Desenvolvimento de Sistemas da **Faculdade Eniac**.
 Autora: **Thaina Bitencourt** (RA 202972017), Jacareí, 2026.
 
+**Testar online no Expo Snack:** https://snack.expo.dev/@thainahelliza/lembrabemthaina
+
 <p align="center">
   <img src="docs/prints/Figura06_inicio.png" width="230" alt="Tela inicial">
   <img src="docs/prints/Figura08_cadastro.png" width="230" alt="Tela de cadastro">
