@@ -1,7 +1,7 @@
 /**
  * LembraBem (versão em arquivo único para o Expo Snack)
  * Aplicativo para ajudar idosos a lembrar horários de remédios e consultas.
- * Projeto de Extensão App Developer, Faculdade Eniac
+ * Projeto de Extensão App Developer, Centro Universitário ENIAC
  * Autora: Thaina Bitencourt (RA 202972017)
  * Código completo e organizado em arquivos: https://github.com/Thainahelliza/lembrabem
  *

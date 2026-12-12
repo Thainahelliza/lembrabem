@@ -2,7 +2,7 @@
 
 Aplicativo mobile que ajuda pessoas idosas a lembrar os horários de remédios, as doses e as consultas médicas. Ele tem letras grandes, alto contraste e botões fáceis de apertar.
 
-Projeto de Extensão **App Developer** do curso de Análise e Desenvolvimento de Sistemas da **Faculdade Eniac**.
+Projeto de Extensão **App Developer** do curso de Análise e Desenvolvimento de Sistemas da **Centro Universitário ENIAC**.
 Autora: **Thaina Bitencourt** (RA 202972017), Jacareí, 2026.
 
 **Testar online no Expo Snack:** https://snack.expo.dev/@thainahelliza/lembrabemthaina
