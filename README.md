@@ -62,9 +62,12 @@ Muitos idosos tomam vários remédios por dia, em horários diferentes, e ainda 
 
 ### No navegador, pelo Expo Snack (sem instalar nada)
 
+A pasta [`snack/`](snack/App.js) tem o app inteiro em um arquivo só, pronto para colar no Snack.
+
 1. Acesse [snack.expo.dev](https://snack.expo.dev) e entre com uma conta Expo.
-2. No menu do projeto, use a opção de **importar um repositório Git** e cole o link deste repositório.
-3. Na direita, escolha **Web** para ver no navegador ou **My Device** para abrir no celular com o app **Expo Go**.
+2. Abra o [App.js de arquivo único](https://raw.githubusercontent.com/Thainahelliza/lembrabem/main/snack/App.js), copie tudo (Ctrl+A e Ctrl+C) e cole no lugar do `App.js` do Snack.
+3. Quando o Snack mostrar o aviso de dependência faltando, clique em **Add dependency** (são `@react-native-async-storage/async-storage` e `react-native-safe-area-context`).
+4. Na direita, escolha **Web** para ver no navegador ou **My Device** para abrir no celular com o app **Expo Go**.
 
 ### No computador
 
@@ -96,6 +99,8 @@ src/
     AddScreen.js             Tela 2: Cadastro e edição
     DetailsScreen.js         Tela 3: Detalhes e alertas
     HelpScreen.js            Tela 4: Ajuda e acessibilidade
+snack/
+  App.js                     o app inteiro em um arquivo só, para colar no Expo Snack
 docs/
   prints/                    capturas das telas funcionando
   wireframes/                fluxo de navegação e wireframes (SVG para abrir no Figma, e PNG)
